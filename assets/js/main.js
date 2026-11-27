@@ -1,4 +1,4 @@
-/* Everlasting Beauty Aesthetics — interactions */
+/* Lumelle Beauty Aesthetics — interactions */
 (function () {
   "use strict";
 

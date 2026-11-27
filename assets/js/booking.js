@@ -1,18 +1,18 @@
-/* Everlasting Beauty Aesthetics — booking page */
+/* Lumelle Beauty Aesthetics — booking page */
 (function () {
   "use strict";
 
-  var PHONE = "+639178312324";
-  var PHONE_DISPLAY = "0917 831 2324";
+  var PHONE = "+16045550142";
+  var PHONE_DISPLAY = "(604) 555-0142";
 
   var GROUPS = [
     {
       title: "Treatments & Facials",
       items: [
-        { n: "Extra Glow Facial", p: "₱13,999" },
-        { n: "Lip Rejuvenation", p: "₱8,999" },
-        { n: "Underarm Treatment", p: "₱8,999" },
-        { n: "Scar-Free Leg Treatment", p: "₱13,999" },
+        { n: "Extra Glow Facial", p: "CAD 349" },
+        { n: "Lip Rejuvenation", p: "CAD 229" },
+        { n: "Underarm Treatment", p: "CAD 229" },
+        { n: "Scar-Free Leg Treatment", p: "CAD 349" },
         { n: "Skin Rejuvenation", p: "Inquire" },
         { n: "Intensive Whitening", p: "Inquire" },
         { n: "Carbon Laser", p: "Inquire" }
@@ -21,12 +21,12 @@
     {
       title: "Permanent Hair Removal · Unlimited 1 Year",
       items: [
-        { n: "Half Legs", p: "₱17,999" },
-        { n: "Full Legs", p: "₱20,999" },
-        { n: "Brazilian", p: "₱22,999" },
-        { n: "Arms", p: "₱14,999" },
-        { n: "Beard", p: "₱10,999" },
-        { n: "Mustache", p: "₱12,999" }
+        { n: "Half Legs", p: "CAD 449" },
+        { n: "Full Legs", p: "CAD 529" },
+        { n: "Brazilian", p: "CAD 579" },
+        { n: "Arms", p: "CAD 379" },
+        { n: "Beard", p: "CAD 279" },
+        { n: "Mustache", p: "CAD 329" }
       ]
     }
   ];
@@ -190,7 +190,7 @@
   /* ---------- Submit ---------- */
   function composeMessage() {
     var lines = [];
-    lines.push("Hi Everlasting Beauty! I'd like to book an appointment.");
+    lines.push("Hi Lumelle Beauty! I'd like to book an appointment.");
     lines.push("");
     lines.push("Treatments: " + Array.from(selected).join(", "));
     lines.push("Preferred date: " + fmtDate(selDate));

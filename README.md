@@ -1,10 +1,10 @@
-# Everlasting Beauty Aesthetics — Website
+# Lumelle Beauty Aesthetics — Website
 
-A high-end, single-page marketing site for **Everlasting Beauty Aesthetics** (Quezon City),
-built from content scraped from their [Facebook page](https://www.facebook.com/profile.php?id=61553950053744).
+A high-end demo site for **Lumelle Beauty Aesthetics**, a fictional clinic in Vancouver, BC.
+The name, logo, phone, address, socials and numbers are all placeholders (anonymised 2026-11-27).
 
 ## Design
-- **Vibe & palette** taken from the brand's own promo poster + logo: warm greige base,
+- **Vibe & palette** warm and editorial: warm greige base,
   silver gradients, charcoal ink, and a gold accent. Elegant editorial serif (Cormorant
   Garamond) paired with a clean geometric sans (Jost).
 - **Layout** follows the provided reference structure (centered logo nav, fanned hero
@@ -19,14 +19,14 @@ assets/js/main.js     # sticky nav, mobile menu, scroll reveals, hero parallax
 assets/img/           # logo + curated editorial photography
 ```
 
-## Content (scraped)
+## Content (placeholder)
 - Tagline: *The Beauty that Lasts.*
-- Signature packages: Extra Glow Facial (₱13,999), Lip Rejuvenation (₱8,999),
-  Underarm Treatment (₱8,999), Scar-Free Leg Treatment (₱13,999).
-- Permanent hair removal (unlimited / 1 year): Half Legs ₱17,999 · Full Legs ₱20,999 ·
-  Brazilian ₱22,999 · Arms ₱14,999 · Beard ₱10,999 · Mustache ₱12,999.
-- Contact: 1506 Joshua Jordan Plains, Quezon City · 0917 831 2324 · IG @everlastingbeauty.ph.
-- Social proof: 100% recommend · 2.2K+ followers · 12 five-star reviews.
+- Signature packages: Extra Glow Facial (CAD 349), Lip Rejuvenation (CAD 229),
+  Underarm Treatment (CAD 229), Scar-Free Leg Treatment (CAD 349).
+- Permanent hair removal (unlimited / 1 year): Half Legs CAD 449 · Full Legs CAD 529 ·
+  Brazilian CAD 579 · Arms CAD 379 · Beard CAD 279 · Mustache CAD 329.
+- Contact: 123 Example Street, Vancouver, BC (placeholder) · (604) 555-0142 · IG @lumellebeauty.
+- Social proof: 100% recommend · 5K+ followers · 50+ five-star reviews (placeholder).
 
 ## Photography
 Editorial stock photography (Unsplash, free license) was used as high-end placeholder
