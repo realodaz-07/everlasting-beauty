@@ -15,7 +15,7 @@ name: Publish eb.okstudios.cloud
 # CLOUDFLARE_API_TOKEN is REQUIRED. Missing, empty or rejected -> the job FAILS
 # and says so. It must never skip the publish and pass.
 #   gh secret set CLOUDFLARE_API_TOKEN -R realodaz-07/everlasting-beauty
-# Use the EXISTING `craft-agent (full)` Cloudflare token. Never mint a new one.
+# Use the EXISTING .pro account token (Infisical /okstudios-pro CLOUDFLARE_API_TOKEN). Never mint a new one.
 # No R2 access key is stored anywhere: it is derived from that token below.#
 # HISTORY: this repo had NO CLOUDFLARE_API_TOKEN secret at all and the workflow
 # was described as "dormant". It is not dormant now - it fails loudly instead.
@@ -40,7 +40,7 @@ concurrency:
 env:
   SITE_HOST: eb.okstudios.cloud
   R2_BUCKET: okstudios-sites
-  CF_ACCOUNT_ID: 1a27e68352eb5c992f9f46417dc6dc7a
+  CF_ACCOUNT_ID: ac14c2ec13188a124d290b53d1d2a3cd   # .pro account; okstudios.cloud moved here 2026-11-17
   GH_REPO: realodaz-07/everlasting-beauty
 
 jobs:
@@ -54,7 +54,7 @@ jobs:
       - name: Require the Cloudflare token
         run: |
           if [ -z "$CF_TOKEN" ]; then
-            echo "::error title=Missing secret CLOUDFLARE_API_TOKEN::$GH_REPO has no CLOUDFLARE_API_TOKEN secret. Publish ABORTED - $SITE_HOST was NOT updated. Fix: gh secret set CLOUDFLARE_API_TOKEN -R $GH_REPO (use the existing 'craft-agent (full)' token; never mint a new one)."
+            echo "::error title=Missing secret CLOUDFLARE_API_TOKEN::$GH_REPO has no CLOUDFLARE_API_TOKEN secret. Publish ABORTED - $SITE_HOST was NOT updated. Fix: gh secret set CLOUDFLARE_API_TOKEN -R $GH_REPO (use the .pro token from Infisical /okstudios-pro; never mint a new one)."
             exit 1
           fi
           echo "CLOUDFLARE_API_TOKEN is present - proceeding."
